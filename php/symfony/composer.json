@@ -1,0 +1,26 @@
+{
+    "name": "typeid/typeid-symfony",
+    "description": "Symfony integration for TypeID - Doctrine type, serializer, and validator",
+    "type": "symfony-bundle",
+    "license": "Apache-2.0",
+    "keywords": ["typeid", "uuid", "symfony", "doctrine"],
+    "require": {
+        "php": ">=8.1",
+        "typeid/typeid-php": "^1.0",
+        "doctrine/dbal": "^3.0|^4.0",
+        "symfony/framework-bundle": "^6.0|^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0|^11.0|^12.0",
+        "symfony/serializer": "^6.0|^7.0",
+        "symfony/validator": "^6.0|^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TypeId\\Symfony\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

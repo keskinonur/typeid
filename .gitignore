@@ -1,1 +1,8 @@
 dist/
+
+# PHP
+php/*/vendor/
+php/*/composer.lock
+php/*/.phpunit.cache/
+php/typeid/vendor-*/
+php/*/.phpunit.result.cache

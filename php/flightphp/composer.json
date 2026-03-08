@@ -1,0 +1,23 @@
+{
+    "name": "typeid/typeid-flightphp",
+    "description": "FlightPHP integration for TypeID - route helpers and middleware",
+    "type": "library",
+    "license": "Apache-2.0",
+    "keywords": ["typeid", "uuid", "flightphp", "flight"],
+    "require": {
+        "php": ">=8.1",
+        "typeid/typeid-php": "^1.0",
+        "flightphp/core": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TypeId\\FlightPhp\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

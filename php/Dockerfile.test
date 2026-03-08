@@ -1,0 +1,19 @@
+ARG PHP_VERSION=8.4
+FROM php:${PHP_VERSION}-cli
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    git unzip \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
+
+WORKDIR /app
+
+COPY typeid/composer.json composer.json
+RUN composer install --no-interaction --quiet --prefer-dist
+
+COPY typeid/phpunit.xml phpunit.xml
+COPY typeid/src/ src/
+COPY typeid/tests/ tests/
+
+CMD ["vendor/bin/phpunit", "--colors=always"]

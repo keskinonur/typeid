@@ -1,0 +1,52 @@
+services:
+  php81:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+      args:
+        PHP_VERSION: "8.1"
+    volumes:
+      - ./typeid/src:/app/src:ro
+      - ./typeid/tests:/app/tests:ro
+      - ./typeid/composer.json:/app/composer.json:ro
+      - ./typeid/phpunit.xml:/app/phpunit.xml:ro
+      - ../spec:/spec:ro
+
+  php82:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+      args:
+        PHP_VERSION: "8.2"
+    volumes:
+      - ./typeid/src:/app/src:ro
+      - ./typeid/tests:/app/tests:ro
+      - ./typeid/composer.json:/app/composer.json:ro
+      - ./typeid/phpunit.xml:/app/phpunit.xml:ro
+      - ../spec:/spec:ro
+
+  php83:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+      args:
+        PHP_VERSION: "8.3"
+    volumes:
+      - ./typeid/src:/app/src:ro
+      - ./typeid/tests:/app/tests:ro
+      - ./typeid/composer.json:/app/composer.json:ro
+      - ./typeid/phpunit.xml:/app/phpunit.xml:ro
+      - ../spec:/spec:ro
+
+  php84:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+      args:
+        PHP_VERSION: "8.4"
+    volumes:
+      - ./typeid/src:/app/src:ro
+      - ./typeid/tests:/app/tests:ro
+      - ./typeid/composer.json:/app/composer.json:ro
+      - ./typeid/phpunit.xml:/app/phpunit.xml:ro
+      - ../spec:/spec:ro
